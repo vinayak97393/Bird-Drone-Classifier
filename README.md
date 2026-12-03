@@ -6,7 +6,7 @@ The project includes a trained image classification model and an interactive Str
 
 ## 🚀 Live Application
 
-Coming soon! The application will be deployed using Streamlit Community Cloud.
+https://bird-drone-classifier-mkmnswdxfy3xayeabp5cqy.streamlit.app/
 
 ## 🎯 Project Objective
 
